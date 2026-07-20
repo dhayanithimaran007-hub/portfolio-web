@@ -176,7 +176,7 @@ export default function Home() {
             </motion.div>
 
             <motion.div
-              className="absolute -right-4 bottom-16 glass rounded-2xl px-4 py-3"
+              className="absolute -right-4 bottom-16 hidden md:block glass rounded-2xl px-4 py-3"
               animate={{ y: [0, 10, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
             >
@@ -184,6 +184,22 @@ export default function Home() {
               <p className="font-mono text-sm text-cyan-300">Privacy + Security</p>
             </motion.div>
           </div>
+
+          <motion.div
+            className="mt-6 flex justify-center md:hidden"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.8 }}
+          >
+            <motion.div
+              className="glass rounded-2xl px-4 py-3 w-full max-w-sm"
+              animate={{ y: [0, 8, 0] }}
+              transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+            >
+              <p className="text-xs text-slate-400">Focus</p>
+              <p className="font-mono text-sm text-cyan-300">Privacy + Security</p>
+            </motion.div>
+          </motion.div>
         </motion.div>
       </div>
 
